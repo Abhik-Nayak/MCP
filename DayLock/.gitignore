@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+*.db
+.pytest_cache/
+node_modules/
+dist/
+*.db.bak
