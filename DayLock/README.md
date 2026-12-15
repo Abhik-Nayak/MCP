@@ -163,7 +163,7 @@ DayLock/
 cd backend
 python -m venv .venv
 .venv\Scripts\python -m pip install -r requirements.txt     # macOS/Linux: .venv/bin/python
-.venv\Scripts\python -m uvicorn app.main:app --reload
+.venv\Scripts\python -m uvicorn app.main:app --reload --env-file .env
 ```
 
 `backend/app.db` is created on the first start. Set the `DB_PATH` environment variable to store it somewhere else.
